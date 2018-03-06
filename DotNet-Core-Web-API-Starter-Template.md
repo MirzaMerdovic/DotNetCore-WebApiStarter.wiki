@@ -1,5 +1,5 @@
 # Introduction
-This is a simple template for Web Api that should help kick-start your development.
+This is a simple template for Web Api that should help kick-start your development. Template uses .NET Core 2.0
 
 # Template Content
 I tried to add the functionalities that are usually going to be used, which includes:
