@@ -15,6 +15,5 @@ I tried to add the functionalities that are usually going to be used, which incl
 
 # TODOs
 
-* Clean referenced dependencies to make template as thin as possible
 * Do more tests
 * Try to create VSIX template
