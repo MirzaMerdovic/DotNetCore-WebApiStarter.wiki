@@ -7,13 +7,8 @@ I tried to add the functionalities that are usually going to be used, which incl
 * CORS
 * Configuration transformation (appsettings(.environment).json)
 * Response caching
-* Swagger
-* Application Insight configuration
-* Global exception handling which includes sending erroneous request to Application Insight.
+* Swagger accompanied with request/response examples
+* Global exception handling 
 * DI - example of using built in DI capabilities.
-* ValuesController - extended controller example that includes routing and IActionResult => Http Response examples
-
-# TODOs
-
-* Do more tests
-* Try to create VSIX template
+* Example of using custom middleware
+* FooController - extended controller example that includes routing, file upload and IActionResult => Http Response examples 
